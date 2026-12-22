@@ -1,0 +1,94 @@
+# Unreal Engine
+/Build
+/Dist
+/Intermediate
+/Saved
+/DerivedDataCache
+/Builds
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.VC.db
+*.VC.VC.opendb
+*.opensdf
+*.suo
+*.user
+*.sdf
+*.ncb
+*.orig
+*.pdb
+*.idb
+*.ipch
+*.tlog
+*.log
+*.cache
+*.dot
+*.tvsconfig
+*.tvsconfig.user
+*.obj
+*.exp
+*.lib
+*.ilk
+*.pch
+*.dll
+*.exe
+*.exp
+*.lib
+*.ilk
+*.pch
+*.pdb
+*.tlog
+*.log
+*.cache
+*.dot
+*.tvsconfig
+*.tvsconfig.user
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Project specific
+# !*.uproject  # Keep this commented - see below
+
+# Keep .uproject tracked
+!*.uproject
+
+# Plugins (if not in source control)
+/Plugins
+/Plugins/**
+
+# Local settings
+/Config/Local*.ini
+/Saved/Config/Local*.ini
+
+# Build artifacts
+*.apk
+*.ipa
+*.app
+*.exe
+*.dll
+*.pdb
+*.lib
+*.exp
+*.ilk
+
+# Shader cache
+/DerivedDataCache
+/ShaderCache
+
+# Logs
+*.log
+/Logs
+/Saved/Logs
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.backup

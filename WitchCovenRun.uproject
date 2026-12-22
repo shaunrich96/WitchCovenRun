@@ -1,0 +1,40 @@
+{
+  "FileVersion": 3,
+  "EngineAssociation": "5.9",
+  "Category": "",
+  "Description": "An infinite runner game where a cute witch flies on her broom to the annual Coven Meet, dodging spooky obstacles.",
+  "Modules": [
+    {
+      "Name": "WitchCovenRun",
+      "Type": "Runtime",
+      "LoadingPhase": "Default",
+      "AdditionalDependencies": [
+        "EnhancedInput",
+        "UMG",
+        "Paper2D",
+        "AIModule",
+        "GameplayAbilities",
+        "GameplayTags",
+        "GameplayTasks",
+        "NavigationSystem"
+      ]
+    }
+  ],
+  "Plugins": [
+    {
+      "Name": "Paper2D",
+      "Enabled": true
+    },
+    {
+      "Name": "GameplayAbilities",
+      "Enabled": true
+    }
+  ],
+  "TargetPlatforms": [
+    "Windows",
+    "Mac",
+    "Linux",
+    "Android",
+    "IOS"
+  ]
+}
